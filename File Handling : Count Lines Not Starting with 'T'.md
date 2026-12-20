@@ -13,7 +13,25 @@ To write a Python program that counts the number of lines in a text file `story.
 
 ## 🧾 Program
 Add code here
-
+'''
+with open("story.txt","r") as f:
+    s=f.readlines()
+    count=0
+    for i in s:
+        if i[0] !="T":
+            count+=1
+    print(count)
+'''
 ## Output
+'''
+with open("story.txt","r") as f:
+    s=f.readlines()
+    count=0
+    for i in s:
+        if i[0] !="T":
+            count+=1
+    print(count)
+'''
+<img width="918" height="67" alt="image" src="https://github.com/user-attachments/assets/6d857284-8cd4-40b1-9e27-87d1d3a7d949" />
 
 ## Result
