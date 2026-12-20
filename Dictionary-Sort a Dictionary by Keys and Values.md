@@ -31,8 +31,26 @@ To write a Python program that sorts a dictionary's:
 
 ## 🧪Program
 Add Code here
-
+'''
+dict1={
+    1:"Iron man",
+    2:"Captain America",
+    3:"Thor",
+    4:"Winter Solider",
+    5:"Spider man",
+    6:"Hulk",
+    7:"Hawk eye"
+}
+print(sorted(dict1.items()))
+print(sorted(dict1.items(),key=lambda item: item[1]))
+'''
 ## Sample Output
+'''
+PS C:\Users\acer\Desktop\python_projects\Module-4> & 'C:\Users\acer\AppData\Local\Programs\Python\Python314\python.exe' 'c:\Users\acer\Desktop\python_projects\Module-4\sorted dicionary.py'
+[(1, 'Iron man'), (2, 'Captain America'), (3, 'Thor'), (4, 'Winter Solider'), (5, 'Spider man'), (6, 'Hulk'), (7, 'Hawk eye')]
+[(2, 'Captain America'), (7, 'Hawk eye'), (6, 'Hulk'), (1, 'Iron man'), (5, 'Spider man'), (3, 'Thor'), (4, 'Winter Solider')]
+'''
+<img width="936" height="141" alt="image" src="https://github.com/user-attachments/assets/f8362e6c-a2aa-46f8-8e6f-a88067492ae4" />
 
 ## Result
 
